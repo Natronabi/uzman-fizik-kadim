@@ -213,3 +213,26 @@ Kullanılmayanlar (`_downloads/raw_audio/freesound_2026-11-23/`): 263471 ve 2634
 | `assets/characters/mirac/` | Blender'da kodla yapıldı (`tools/characters/make_mirac.py`); yüz: izinli fotoğraf | — |
 | `assets/characters/animations/` (booty_hip_hop_dance, capoeira, chapa_giratoria, crying, telling_a_secret, praying, old_man_idle, injured_hurting_idle, kneeling_down) | Adobe Mixamo | Mixamo kullanım şartları |
 | `assets/audio/music/monkeys_spinning_monkeys.ogg` (ilk 60 sn) | "Monkeys Spinning Monkeys" — Kevin MacLeod (incompetech.com) | **CC-BY 4.0**. Oyunda yazılmalı: "Monkeys Spinning Monkeys" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ |
+
+## Seslendirme
+
+Karakter sesleri [ElevenLabs](https://elevenlabs.io) (Eleven v3, ücretli Starter planı, ticari kullanım hakkıyla) ile üretildi. Sesler ElevenLabs ses kütüphanesinden seçildi; gerçek bir kişinin sesi klonlanmadı.
+
+| Karakter | ElevenLabs sesi |
+|---|---|
+| Zehra | Gözde |
+| Kasım Hoca | Emin - Storyteller |
+| Melis | Deniz - Soft, Friendly Narrator |
+| Sude | Irem - Soft, Calm and Whisper |
+| Ecrin | Ezgi - Cute |
+| Enes | Enes - Energetic & Lively (çocuk sesi için inceltildi) |
+| Fatma | Eda Atlas |
+| Hivyan | Şevval Kılınç |
+| Anne | Emine Sumer |
+| Mirac | Ali - Energetic, Encouraging and Young |
+| Efendi | Callum - Husky Trickster (kalınlaştırıldı) |
+| Hemşire | Sultan - Theatrical, Narrator |
+| Gece hemşiresi | Gamze Özdemir |
+| Bekçi Hasan Amca | Seyfullah Kartal |
+| Yeter | Esra |
+| Tuana | Betül Tuna |

@@ -19,6 +19,7 @@ Godot 4 ile yapılmış, Türkçe ve İngilizce, birinci şahıs bir korku oyunu
 ## Özellikler
 
 - Beş bölümlük hikâye, bol diyalog ve konuşmaların gidişini değiştiren seçimler
+- Türkçe seslendirme: bütün karakterler konuşuyor, ses ortama göre değişiyor (hoparlör, uzaktan, kapı arkası, yankı)
 - Saklanma ve gizlilik: dolaplar, yatak altları, çöp konteynerleri, eğilerek gizlenme
 - Dolaşan, ses duyan, kapıları açıp odalara bakan düşmanlar
 - Bulmacalar: şifreli kasalar, sigortalar, merdivenle ulaşılan yerler
@@ -45,8 +46,8 @@ Godot 4 ile yapılmış, Türkçe ve İngilizce, birinci şahıs bir korku oyunu
 
 **[⬇ Son sürümü indir](../../releases/latest)** — Windows `.exe` ve Android `.apk` dosyaları Releases sayfasında.
 
-- **Windows:** `Uzman_Fizik_Kadim_v1.5.exe` dosyasını indirip çalıştırman yeterli, kurulum yok. Windows "bilinmeyen yayıncı" uyarısı verirse **Ek bilgi → Yine de çalıştır** de.
-- **Android:** `Uzman_Fizik_Kadim_v1.5.apk` dosyasını telefona atıp kur. Telefon "bilinmeyen kaynak" uyarısı verirse kuruluma izin vermen gerekir.
+- **Windows:** `Uzman_Fizik_Kadim_v1.6.exe` dosyasını indirip çalıştırman yeterli, kurulum yok. Windows "bilinmeyen yayıncı" uyarısı verirse **Ek bilgi → Yine de çalıştır** de.
+- **Android:** `Uzman_Fizik_Kadim_v1.6.apk` dosyasını telefona atıp kur. Telefon "bilinmeyen kaynak" uyarısı verirse kuruluma izin vermen gerekir.
 
 ## Hata bildir
 
