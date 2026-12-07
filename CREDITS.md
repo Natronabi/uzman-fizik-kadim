@@ -22,6 +22,7 @@ Bu dosya oyun jeneriği için kaynak listesidir. CC-BY lisanslı her asset için
 | `assets/models/city/fences/chain_link_fence.glb` | [Chain Link Fence Low Poly Version](https://sketchfab.com/3d-models/chain-link-fence-low-poly-version-f7d34687536a45108fac3bf1a1055ee2) | KainHunter1997 | CC-BY-4.0 |
 | `assets/models/city/fences/chain_link_fence_modular.glb` | [Modular Chain Link Fence Set](https://sketchfab.com/3d-models/modular-chain-link-fence-set-bd85a8005ff0403cab2f1e9845016b8f) | FrodoUndead | CC-BY-4.0 |
 | `assets/models/city/fences/gate_pack.glb` | [GAME READY GATE ASSET PACK](https://sketchfab.com/3d-models/game-ready-gate-asset-pack-7f9dd33164da46eb87d183efe385a579) | Oxygen3D | CC-BY-4.0 |
+| `assets/models/city/cars/zhiguli/zhiguli_soviet_cars.glb` | [Zhiguli Soviet Cars](https://sketchfab.com/3d-models/zhiguli-soviet-cars-7c3f4bee5d37401d853d2206dc7859fc) | spacelynxcanfly | CC-BY-4.0 |
 | `assets/models/city/street/bench_classic_park.glb` | [Classic Park Bench (Low Poly)](https://sketchfab.com/3d-models/classic-park-bench-low-poly-01a5b64427984632bb44242da3813bb1) | Berk Gedik | CC-BY-4.0 |
 | `assets/models/city/street/bench_old.glb` | [Old Bench](https://sketchfab.com/3d-models/old-bench-c5d7c279adb84e8c9ad1a97dad93e2e3) | MaX3Dd | CC-BY-4.0 |
 | `assets/models/city/street/bench_plastic.glb` | [Plastic Bench | Low Poly](https://sketchfab.com/3d-models/plastic-bench-low-poly-7b5b8ab9ffd64b8c84dac8ab5a2db0b5) | Tangguh2107 | CC-BY-4.0 |
