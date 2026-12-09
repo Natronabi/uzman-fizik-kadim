@@ -4,7 +4,7 @@
 
 Godot 4 ile yapılmış, Türkçe ve İngilizce, birinci şahıs bir korku oyunu. Küçük, karlı bir kasabada yaşayan lise öğrencisi Zehra'nın hikâyesi: bir akşam okuldan eve dönerken dar bir ara sokakta yer yarılır ve Zehra kendini sonu gelmeyen sarı koridorlarda, **Backrooms**'ta bulur. O geceden sonra hiçbir şey eskisi gibi değildir.
 
-> Oyun **beta** aşamasında. Ana menüdeki **Bölüm Seç** ile istediğin bölümden başlayabilirsin.
+> Ana menüdeki **Bölüm Seç** ile istediğin bölümden başlayabilirsin.
 
 ## Bölümler
 
@@ -46,8 +46,8 @@ Godot 4 ile yapılmış, Türkçe ve İngilizce, birinci şahıs bir korku oyunu
 
 **[⬇ Son sürümü indir](../../releases/latest)** — Windows `.exe` ve Android `.apk` dosyaları Releases sayfasında.
 
-- **Windows:** `Uzman_Fizik_Kadim_v1.7.exe` dosyasını indirip çalıştırman yeterli, kurulum yok. Windows "bilinmeyen yayıncı" uyarısı verirse **Ek bilgi → Yine de çalıştır** de.
-- **Android:** `Uzman_Fizik_Kadim_v1.7.apk` dosyasını telefona atıp kur. Telefon "bilinmeyen kaynak" uyarısı verirse kuruluma izin vermen gerekir.
+- **Windows:** `Uzman_Fizik_Kadim_v1.0.exe` dosyasını indirip çalıştırman yeterli, kurulum yok. Windows "bilinmeyen yayıncı" uyarısı verirse **Ek bilgi → Yine de çalıştır** de.
+- **Android:** `Uzman_Fizik_Kadim_v1.0.apk` dosyasını telefona atıp kur. Telefon "bilinmeyen kaynak" uyarısı verirse kuruluma izin vermen gerekir.
 
 ## Hata bildir
 
