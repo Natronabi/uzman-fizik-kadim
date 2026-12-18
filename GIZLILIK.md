@@ -43,7 +43,7 @@ Oyun ilerlemeniz ve ayarlarınız yalnızca kendi cihazınızda saklanır, kimse
 
 ## Çocuklar
 
-Oyun korku ve kan içerir, çocuklara yönelik değildir.
+Oyun 16 yaş ve üzeri oyuncular içindir; gerilim ve korku öğeleri içerir.
 
 ## Değişiklikler
 
@@ -68,6 +68,6 @@ Sorularınız için: natronabigames@gmail.com
 - **What we do not collect:** there are no accounts. We do not ask for or collect your name, email, contacts, photos, audio recordings or precise location.
 - **Stored on your device:** your progress and settings stay on your own device and are deleted when you uninstall the app or clear its data.
 - **Permissions:** internet and network state (to load ads), advertising ID (for AdMob), basic phone state, wake lock and foreground service (used by Google's ad library; no access to calls or phone numbers), vibration (touch feedback).
-- **Children:** the game contains horror and blood and is not directed at children.
+- **Children:** the game is meant for players aged 16 and over and contains suspense and horror elements.
 - **Changes:** if this policy changes, the new version will be published at the same address with a new date.
 - **Contact:** natronabigames@gmail.com
